@@ -1,0 +1,38 @@
+.auth-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; padding: 40px 20px; }
+
+.auth-bg { position: fixed; inset: 0; z-index: 0; }
+.auth-orb { position: absolute; border-radius: 50%; filter: blur(100px); opacity: 0.3; }
+.auth-orb-1 { width: 500px; height: 500px; background: var(--primary); top: -150px; right: -100px; }
+.auth-orb-2 { width: 400px; height: 400px; background: var(--accent); bottom: -100px; left: -100px; }
+
+.auth-container { position: relative; z-index: 1; width: 100%; max-width: 440px; }
+
+.auth-card { padding: 40px; border-radius: var(--radius-xl); }
+
+.auth-header { text-align: center; margin-bottom: 32px; }
+.auth-logo { font-family: var(--font-display); font-size: 24px; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; margin-bottom: 24px; }
+.auth-header h1 { font-family: var(--font-display); font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+.auth-header p { color: var(--text-muted); font-size: 14px; }
+
+.input-wrapper { position: relative; }
+.input-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 16px; }
+.input-wrapper .form-input { padding-left: 42px; }
+.toggle-password { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 16px; cursor: pointer; background: none; border: none; }
+
+.auth-options { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.remember-me { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); cursor: pointer; }
+.remember-me input { accent-color: var(--primary); }
+.forgot-link { font-size: 13px; color: var(--primary); transition: opacity var(--transition-fast); }
+.forgot-link:hover { opacity: 0.8; }
+
+.auth-submit { width: 100%; }
+
+.auth-divider { display: flex; align-items: center; gap: 16px; margin: 24px 0; }
+.auth-divider::before, .auth-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.auth-divider span { font-size: 12px; color: var(--text-muted); white-space: nowrap; }
+
+.social-buttons { display: flex; gap: 12px; }
+.social-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; }
+
+.auth-switch { text-align: center; margin-top: 24px; font-size: 14px; color: var(--text-muted); }
+.auth-switch a { color: var(--primary); font-weight: 600; }
